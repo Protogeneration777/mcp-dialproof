@@ -1,4 +1,4 @@
-import express from "express";
+mport express from "express";
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/streamableHttp.js";
 import { z } from "zod";
@@ -52,7 +52,7 @@ async function fetchDialProofStats(days: number, fields: string[]) {
   }
   return res.json();
 }
-Page 9 of 15 DialProof / AutoCaller Ops API  Beginner Edition Dec 2026
+
 function createServer() {
   const server = new McpServer({
     name: "dialproof-stats",
@@ -120,6 +120,7 @@ app.get("/mcp", (_req, res) /> {
     error: { code: -32000, message: "Method not allowed. Use POST for Streamable HTTP MCP." },
     id: null,
   });
+
 });
 app.delete("/mcp", (_req, res) /> {
 res.status(405).set("Allow", "POST").end();

@@ -134,7 +134,7 @@ app.delete("/mcp", (_req, res) => {
   res.status(405).set("Allow", "POST").end();
 });
 
-const PORT = Number(process.env.PORT) || 3000;
+const PORT = Number(process.env.PORT) || 8080;
 app.listen(PORT, () => {
   console.log(`DialProof MCP server listening on port ${PORT}`);
 });
